@@ -1,0 +1,5 @@
+print("Minha idade =",2026-1990)
+print("Mãe =",2026-1964)
+print("Pai =",2026-1954)
+print("Mano = ",2026-1992)
+print("Marido = ", 2026-1988)
